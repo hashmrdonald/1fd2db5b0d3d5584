@@ -1,0 +1,9 @@
+Video URL:
+https://hashmrdonald.github.io/player/?list=https://raw.githubusercontent.com/hashmrdonald/1fd2db5b0d3d5584/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://hashmrdonald.github.io/player/?list=https://raw.githubusercontent.com/hashmrdonald/1fd2db5b0d3d5584/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/d12784443f04e20c3b3807d79fa797bb.ass
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/f076ab4761786745559e8fa64cf440f8.srt
